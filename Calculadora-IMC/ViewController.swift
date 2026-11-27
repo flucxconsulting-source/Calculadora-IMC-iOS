@@ -11,7 +11,7 @@ class ViewController: UIViewController {
     
     @IBOutlet weak var heightLabel: UILabel!
     @IBOutlet weak var weightLabel: UILabel!
-    
+    @IBOutlet weak var contentView: UIView!
     @IBOutlet weak var resultLabel: UILabel!
     @IBOutlet weak var resultDescriptionLabel: UILabel!
     
@@ -41,24 +41,19 @@ class ViewController: UIViewController {
         switch result {
         case 00.0..<18.5:
             resultDescriptionLabel.text = "Bajo peso"
-            resultDescriptionLabel.textColor = UIColor.bmiUnderweight
-            resultLabel.textColor = UIColor.bmiUnderweight
+            contentView.backgroundColor = UIColor.bmiUnderweight
         case 18.5..<25.0:
             resultDescriptionLabel.text = "Peso normal"
-            resultDescriptionLabel.textColor = UIColor.bmiNormal
-            resultLabel.textColor = UIColor.bmiNormal
+            contentView.backgroundColor = UIColor.bmiNormal
         case 25.0..<30.0:
             resultDescriptionLabel.text = "Sobrepeso"
-            resultDescriptionLabel.textColor = UIColor.bmiOverweight
-            resultLabel.textColor = UIColor.bmiOverweight
+            contentView.backgroundColor = UIColor.bmiOverweight
         case 30.0..<35.0:
             resultDescriptionLabel.text = "Obesidad"
-            resultDescriptionLabel.textColor = UIColor.bmiObesity
-            resultLabel.textColor = UIColor.bmiObesity
+            contentView.backgroundColor = UIColor.bmiObesity
         default:
             resultDescriptionLabel.text = "Obesidad extrema"
-            resultDescriptionLabel.textColor = UIColor.bmiExtremeObesity
-            resultLabel.textColor = UIColor.bmiExtremeObesity
+            contentView.backgroundColor = UIColor.bmiExtremeObesity
         }
     }
 }
